@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gemini": {
+      "command": "npx",
+      "args": ["-y", "@rlabs-inc/gemini-mcp@0.8.1"],
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY:-injected-by-proxy}",
+        "NODE_USE_ENV_PROXY": "1",
+        "GEMINI_OUTPUT_DIR": "./gemini-output",
+        "QUIET": "true"
+      }
+    }
+  }
+}
